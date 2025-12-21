@@ -1,5 +1,6 @@
 public class AddressBookMain{
     public static void main(String[] args){
-        System.out.println("Welcome to Address Book Program");
+        AddressBook book=new AddressBook();
+        System.out.println("Contact created");
     }
 }
